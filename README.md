@@ -1,6 +1,6 @@
-# 🎓 Student Management System (Day 15)
+# 🎓 Student Management System 
 
-The final project of the "15 Days, 15 Projects" Challenge. A robust CRUD application that allows administrators to store, view, and delete student records using a SQL database and a Graphical User Interface.
+ A robust CRUD application that allows administrators to store, view, and delete student records using a SQL database and a Graphical User Interface.
 
 ## 🚀 Features
 
